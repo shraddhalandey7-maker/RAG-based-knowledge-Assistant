@@ -1,0 +1,15 @@
+# API keys — never commit
+.env
+
+# Virtual environment
+.venv/
+
+# Generated at ingest time — document-specific, not source code
+chroma_db/
+bm25_data.pkl
+topic_index.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
