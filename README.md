@@ -1,4 +1,4 @@
-# my-first-rag
+# RAG for internal use
 
 A local RAG (Retrieval-Augmented Generation) pipeline that lets you ask natural language questions about any PDF and get answers drawn strictly from that document — with page citations.
 
